@@ -1,11 +1,13 @@
 /*
- * Load Google Fonts.
- *
- * NOTE: Browsers require that @import statements come before any other rules,
- * so URL imports need to be above imports like @import 'tailwindcss' which are
- * inlined in the compiled CSS.
+ * Self-hosted Fira Mono font.
  */
-@import url('https://fonts.googleapis.com/css2?family=Fira+Mono&display=swap');
+@font-face {
+  font-family: 'Fira Mono';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('/fonts/FiraMono-Regular.woff2') format('woff2');
+}
 
 /* Include Tailwind CSS */
 @import 'tailwindcss';

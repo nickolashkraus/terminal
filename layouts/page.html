@@ -5,7 +5,7 @@
   {{ $hasTOC := gt $tocLength 0 }}
 
   {{ if $hasTOC }}
-  <div class="m-auto max-w-2xl lg:max-w-4xl">
+  <div class="m-auto max-w-3xl lg:max-w-4xl">
     <div class="grid grid-cols-12 gap-4">
       <div class="hidden lg:col-span-2 lg:block togglable-toc">
         <aside class="sticky top-0 h-[80vh] w-48 overflow-x-hidden overflow-y-auto lg:max-h-screen">
@@ -19,7 +19,7 @@
       <div class="hidden lg:col-span-1 lg:block togglable-empty"></div>
       <div class="col-span-12 lg:col-span-9 togglable-main">
     {{ else }}
-    <div class="m-auto max-w-2xl">
+    <div class="m-auto max-w-3xl">
       <div>
     {{ end }}
         <div class="markdownify">
@@ -47,12 +47,10 @@
 {{ end }}
 
 {{ define "aside" }}
-  <hr />
     {{ if .Description }}
+    <hr />
     <div class="markdown prose footnotes-hidden w-full max-w-none pb-2">
       {{ .Description | markdownify }}
     </div>
-  {{ else }}
-    {{ .Summary }}
   {{ end }}
 {{ end }}
